@@ -48,6 +48,22 @@ footer{text-align:center;padding:25px;border-top:1px solid #39ff7030;color:#8794
  .photo-frame{width:260px;height:330px}
  section{padding:65px 7%}
 }
+ .hero-image {
+    width: 420px;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 25px;
+    border: 2px solid #00ff66;
+    box-shadow: 0 0 35px rgba(0, 255, 102, 0.3);
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
 </style>
 </head>
 <body>
@@ -73,7 +89,13 @@ footer{text-align:center;padding:25px;border-top:1px solid #39ff7030;color:#8794
 <a href="#about" class="btn btn-outline">ABOUT ME</a>
 </div>
 <div class="photo-frame">
-<img src="vivek-profile.webp"
+<div class="hero-image">
+    <img
+        src="vivek-profile.webp"
+        alt="Vivek Poonia"
+        class="profile-photo"
+    >
+</div>
 </div>
 </header>
 

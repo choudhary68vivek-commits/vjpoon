@@ -4,140 +4,589 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>VJPOON | Vivek Poonia</title>
-<meta name="description" content="Explore the digital world, projects and journey of Vivek Poonia.">
+
+<meta name="description" content="The digital world of Vivek Poonia. Ideas, innovation and imagination.">
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{--green:#39ff70;--bg:#050807;--panel:#0c1510;--white:#f5fff7}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--white);font-family:Arial,sans-serif;line-height:1.7}
-nav{position:sticky;top:0;z-index:10;background:#050807ed;border-bottom:1px solid #39ff7030;padding:17px 8%;display:flex;justify-content:space-between;align-items:center;backdrop-filter:blur(15px)}
-.logo{font-size:27px;font-weight:900;letter-spacing:4px;color:var(--green)}
-nav a{color:#ddd;text-decoration:none;margin-left:22px;font-size:13px}
-nav a:hover{color:var(--green)}
-.hero{min-height:85vh;display:flex;align-items:center;justify-content:space-between;gap:40px;padding:75px 10%;background:radial-gradient(ellipse at 75% 45%,#123d20 0%,#050807 55%)}
-.hero-text{max-width:600px}
-.tag{color:var(--green);letter-spacing:4px;font-size:12px}
-h1{font-size:clamp(48px,8vw,90px);line-height:1.1;margin:20px 0;letter-spacing:3px}
-h1 span,.green{color:var(--green)}
-.hero p{color:#b6c4b9;margin:20px 0 30px}
-.btn{display:inline-block;padding:13px 25px;background:var(--green);color:#061009;text-decoration:none;font-weight:bold;border-radius:5px;margin:5px 5px 5px 0;transition:.3s}
-.btn:hover{transform:translateY(-4px);box-shadow:0 0 25px #39ff7070}
-.btn-outline{background:transparent;color:var(--green);border:1px solid var(--green)}
-.photo-frame{width:330px;height:420px;flex-shrink:0}
-.photo-frame img{width:100%;height:100%;object-fit:cover;object-position:center top}
-section{padding:90px 10%}
-.heading{text-align:center;font-size:38px;margin-bottom:12px}
-.sub{text-align:center;color:#8e9d91;margin-bottom:45px}
-.about{max-width:800px;margin:auto;text-align:center;color:#c4d0c6}
-.projects{background:#09110c}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
-.card{background:var(--panel);padding:30px;border:1px solid #39ff7030;border-radius:12px;transition:.3s}
-.card:hover{transform:translateY(-7px);border-color:var(--green);box-shadow:0 0 25px #39ff7015}
-.card h3{color:var(--green);margin-bottom:12px}
-.card p{color:#aab8ad;font-size:14px}
-.skills{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-.skills span{padding:11px 20px;border:1px solid #39ff7060;border-radius:30px;color:var(--green)}
-.contact{text-align:center;background:radial-gradient(ellipse at center,#12351c,#050807 75%)}
-footer{text-align:center;padding:25px;border-top:1px solid #39ff7030;color:#87948a;font-size:13px}
-@media(max-width:750px){
- nav{flex-direction:column;gap:12px}
- nav a{margin:0 7px}
- .hero{flex-direction:column-reverse;text-align:center;padding:65px 7%}
- .photo-frame{width:260px;height:330px}
- section{padding:65px 7%}
-}
- .hero-image {
-    width: 420px;
-    height: 500px;
+
+:root {
+    --bg: #020907;
+    --green: #00ed83;
+    --light-green: #71ffc0;
+    --text: #f4fff9;
+    --muted: #a0b8ad;
+    --panel: #081713;
 }
 
-.profile-photo {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      radial-gradient(ellipse at 75% 35%, rgba(0,180,110,.13), transparent 48%),
+      radial-gradient(ellipse at 10% 85%, rgba(0,90,65,.15), transparent 50%);
+}
+
+/* NAVIGATION */
+
+header {
+    width: 100%;
+    padding: 25px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 29px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: var(--green);
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #d7e9df;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--green);
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 100vh;
+    padding: 140px 8% 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-content {
+    max-width: 600px;
+    flex: 1;
+}
+
+.small-title {
+    color: var(--green);
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(48px, 7vw, 88px);
+    line-height: 1.08;
+    font-weight: 800;
+    letter-spacing: -3px;
+}
+
+h1 span {
+    color: var(--green);
+    text-shadow: 0 0 25px rgba(0,237,131,.2);
+}
+
+.hero-content p {
+    color: var(--muted);
+    line-height: 1.9;
+    margin-top: 25px;
+    max-width: 480px;
+    font-size: 16px;
+}
+
+.buttons {
+    display: flex;
+    gap: 18px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 28px;
+    border: 1px solid var(--green);
+    border-radius: 4px;
+    text-decoration: none;
+    color: var(--green);
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.btn.primary {
+    background: var(--green);
+    color: #001b10;
+    font-weight: bold;
+}
+
+.btn:hover {
+    box-shadow: 0 0 25px rgba(0,237,131,.3);
+    transform: translateY(-3px);
+}
+
+/* PHOTO - NO FRAME, NO BORDER */
+
+.hero-image {
+    width: min(520px, 48%);
+    flex-shrink: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 105px 8%;
+}
+
+.section-heading {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.section-heading span {
+    color: var(--green);
+}
+
+.section-intro {
+    color: var(--muted);
+    line-height: 1.8;
+    max-width: 650px;
+    margin-bottom: 45px;
+}
+
+/* ABOUT */
+
+.about-box {
+    background: rgba(8,23,19,.8);
+    border: 1px solid rgba(0,237,131,.17);
+    border-radius: 12px;
+    padding: 35px;
+}
+
+.about-box p {
+    color: var(--muted);
+    line-height: 2;
+}
+
+/* PROJECTS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.project-card {
+    background: var(--panel);
+    border: 1px solid rgba(0,237,131,.17);
+    border-radius: 12px;
+    padding: 30px;
+    transition: .3s;
+}
+
+.project-card:hover {
+    border-color: var(--green);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,237,131,.08);
+}
+
+.project-card h3 {
+    color: var(--light-green);
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.project-card p {
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* SKILLS */
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.skill-card {
+    background: var(--panel);
+    border: 1px solid rgba(0,237,131,.17);
+    border-radius: 10px;
+    padding: 28px 15px;
+    text-align: center;
+    transition: .3s;
+}
+
+.skill-card:hover {
+    border-color: var(--green);
+    transform: translateY(-4px);
+}
+
+.skill-card h3 {
+    color: var(--light-green);
+}
+
+/* CONTACT */
+
+.contact-box {
+    padding: 55px 30px;
+    text-align: center;
+    background: linear-gradient(135deg, #08251b, #06130f);
+    border: 1px solid rgba(0,237,131,.3);
+    border-radius: 15px;
+}
+
+.contact-box p {
+    color: var(--muted);
+    margin: 20px 0 30px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid rgba(0,237,131,.12);
+    color: #789589;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* TABLET */
+
+@media(max-width: 950px) {
+
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-top: 150px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-image {
+        width: min(600px, 100%);
+        align-self: center;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .skills {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width: 600px) {
+
+    header {
+        padding: 20px 5%;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 14px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    .hero {
+        padding: 175px 6% 60px;
+        gap: 40px;
+    }
+
+    h1 {
+        font-size: 49px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .section {
+        padding: 75px 6%;
+    }
+
+    .section-heading {
+        font-size: 34px;
+    }
+
+    .cards,
+    .skills {
+        grid-template-columns: 1fr;
+    }
+}
+
 </style>
 </head>
+
 <body>
 
-<nav>
-<div class="logo">VJPOON</div>
-<div>
-<a href="#home">HOME</a>
-<a href="#about">ABOUT</a>
-<a href="#projects">PROJECTS</a>
-<a href="#skills">SKILLS</a>
-<a href="#contact">CONTACT</a>
-</div>
-</nav>
+<header>
 
-<header class="hero" id="home">
-<div class="hero-text">
-<div class="tag">WELCOME TO MY DIGITAL WORLD</div>
-<h1>I'm <span>Vivek</span><br>Poonia.</h1>
-<h2 class="green">Creator. Learner. Innovator.</h2>
-<p>Exploring technology, building digital experiences and turning creative ideas into reality. Welcome to my world.</p>
-<a href="#projects" class="btn">EXPLORE MY WORK ↗</a>
-<a href="#about" class="btn btn-outline">ABOUT ME</a>
-</div>
-<div class="photo-frame">
-<div class="hero-image">
-    <img
-        src="vivek-profile.webp"
-        alt="Vivek Poonia"
-        class="profile-photo"
-    >
-</div>
-</div>
+    <div class="logo">VJ<span>POON</span></div>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+
 </header>
 
-<section id="about">
-<h2 class="heading">ABOUT <span class="green">ME</span></h2>
-<p class="sub">The person behind VJPOON</p>
-<div class="about">
-<p>Hello! I'm Vivek Poonia. This is my personal digital space where I share my projects, websites, skills, ideas and journey. I believe in learning, experimenting and creating something meaningful.</p>
-</div>
+<main>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="small-title">
+            WELCOME TO MY DIGITAL WORLD
+        </div>
+
+        <h1>
+            I'M VIVEK<br>
+            <span>POONIA.</span>
+        </h1>
+
+        <p>
+            An ambitious creator exploring technology,
+            building digital experiences and turning
+            creative ideas into reality.
+        </p>
+
+        <div class="buttons">
+            <a class="btn primary" href="#projects">
+                EXPLORE MY WORK
+            </a>
+
+            <a class="btn" href="#contact">
+                CONTACT ME
+            </a>
+        </div>
+
+    </div>
+
+    <!-- YOUR PHOTO -->
+
+    <div class="hero-image">
+        <img
+            src="vivek-profile.webp"
+            alt="Vivek Poonia"
+        >
+    </div>
+
 </section>
 
-<section class="projects" id="projects">
-<h2 class="heading">MY <span class="green">PROJECTS</span></h2>
-<p class="sub">My creations and digital experiments</p>
-<div class="cards">
-<div class="card">
-<h3>MY VIKBAR AI</h3>
-<p>A personal AI assistant project exploring intelligent technology and digital tools.</p>
-</div>
-<div class="card">
-<h3>KEY PEACE</h3>
-<p>A typing practice website designed to help users improve their typing experience.</p>
-</div>
-<div class="card">
-<h3>FUTURE PROJECTS</h3>
-<p>New ideas and creations will find their home here.</p>
-</div>
-</div>
+<!-- ABOUT -->
+
+<section class="section" id="about">
+
+    <h2 class="section-heading">
+        ABOUT <span>ME</span>
+    </h2>
+
+    <p class="section-intro">
+        Discover the person behind VJPOON.
+    </p>
+
+    <div class="about-box">
+
+        <p>
+            My name is Vivek Poonia. I am passionate
+            about technology, creativity and innovation.
+
+            I enjoy exploring new ideas, learning digital
+            skills and creating projects that bring ideas
+            to life.
+
+            VJPOON represents my journey, my imagination
+            and my vision for the future.
+        </p>
+
+    </div>
+
 </section>
 
-<section id="skills">
-<h2 class="heading">MY <span class="green">SKILLS</span></h2>
-<p class="sub">Technologies and areas I explore</p>
-<div class="skills">
-<span>HTML</span><span>CSS</span><span>JavaScript</span>
-<span>Web Design</span><span>AI Exploration</span><span>Creative Thinking</span>
-</div>
+<!-- PROJECTS -->
+
+<section class="section" id="projects">
+
+    <h2 class="section-heading">
+        MY <span>PROJECTS</span>
+    </h2>
+
+    <p class="section-intro">
+        A collection of my digital experiments,
+        ideas and creations.
+    </p>
+
+    <div class="cards">
+
+        <div class="project-card">
+            <h3>01. My Vikbar AI</h3>
+            <p>
+                A personal AI assistant project focused
+                on creating an intelligent digital experience.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>02. Key Peace</h3>
+            <p>
+                A typing website project designed to make
+                typing practice simple and engaging.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>03. Future Projects</h3>
+            <p>
+                More innovative ideas and digital creations
+                are coming soon.
+            </p>
+        </div>
+
+    </div>
+
 </section>
 
-<section class="contact" id="contact">
-<h2 class="heading">LET'S <span class="green">CONNECT</span></h2>
-<p class="sub">Have an idea? Let's create something together.</p>
-<p>Thank you for visiting my digital world.</p>
-<a href="mailto:YOUR-EMAIL@example.com" class="btn">CONTACT ME ↗</a>
+<!-- SKILLS -->
+
+<section class="section" id="skills">
+
+    <h2 class="section-heading">
+        MY <span>SKILLS</span>
+    </h2>
+
+    <p class="section-intro">
+        Technologies and creative areas I am exploring.
+    </p>
+
+    <div class="skills">
+
+        <div class="skill-card">
+            <h3>HTML</h3>
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS</h3>
+        </div>
+
+        <div class="skill-card">
+            <h3>JavaScript</h3>
+        </div>
+
+        <div class="skill-card">
+            <h3>Creativity</h3>
+        </div>
+
+    </div>
+
 </section>
 
-<footer>© 2026 VJPOON | THE DIGITAL WORLD OF VIVEK POONIA</footer>
+<!-- CONTACT -->
+
+<section class="section" id="contact">
+
+    <div class="contact-box">
+
+        <h2 class="section-heading">
+            LET'S <span>CONNECT</span>
+        </h2>
+
+        <p>
+            Have an idea, a project or an opportunity?
+            Let's connect and create something meaningful.
+        </p>
+
+        <a class="btn primary"
+           href="mailto:YOUR-EMAIL@example.com">
+            EMAIL ME
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+
+    © 2026 VJPOON. Created by Vivek Poonia.
+
+    <br>
+
+    IDEAS. INNOVATION. IMAGINATION.
+
+</footer>
 
 </body>
 </html>
